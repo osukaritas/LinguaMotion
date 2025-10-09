@@ -1,0 +1,17 @@
+﻿# Node
+node_modules/
+npm-debug.log*
+yarn.lock
+package-lock.json
+# Expo / React Native
+.expo/
+.expo-shared/
+dist/
+build/
+web-build/
+# OS files
+.DS_Store
+Thumbs.db
+# Env & secrets (create this file later; don’t commit)
+.env
+.env.local
